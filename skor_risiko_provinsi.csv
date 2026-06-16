@@ -1,0 +1,20 @@
+﻿provinsi,KRISIS,SANKSI,PELUNCURAN,EKONOMI,SERTIFIKASI,NORMAL_POSITIF,TOTAL,SKOR_RISIKO,STATUS
+Nusa Tenggara Barat,25,27,32,11,23,1,119,43.7,🔴 TINGGI
+Nusa Tenggara Timur,29,9,28,15,14,6,101,37.6,🟡 SEDANG
+DKI Jakarta,14,4,6,1,1,28,54,33.3,🟡 SEDANG
+Aceh,5,1,2,2,1,10,21,28.6,🟡 SEDANG
+Jawa Timur,17,20,38,8,14,34,131,28.2,🟡 SEDANG
+Sumatera Selatan,9,5,17,6,5,12,54,25.9,🟡 SEDANG
+Lampung,1,3,1,2,3,6,16,25.0,🟡 SEDANG
+Banten,1,1,4,1,1,3,11,18.2,🟢 RENDAH
+Jawa Tengah,6,5,28,8,10,6,63,17.5,🟢 RENDAH
+Riau,1,3,4,1,1,14,24,16.7,🟢 RENDAH
+Papua Barat,4,2,9,7,4,25,51,11.8,🟢 RENDAH
+Kalimantan Barat,13,2,28,16,61,70,190,7.9,🟢 RENDAH
+Kalimantan Utara,1,1,5,2,0,18,27,7.4,🟢 RENDAH
+Jawa Barat,0,1,2,2,2,9,16,6.2,🟢 RENDAH
+Papua Selatan,1,0,3,1,0,16,21,4.8,🟢 RENDAH
+Kalimantan Timur,1,0,3,1,3,23,31,3.2,🟢 RENDAH
+Kepulauan Bangka Belitung,1,0,18,4,4,14,41,2.4,🟢 RENDAH
+Kalimantan Tengah,1,0,4,0,1,52,58,1.7,🟢 RENDAH
+Kepulauan Riau,0,0,1,0,0,6,7,0.0,🟢 RENDAH
